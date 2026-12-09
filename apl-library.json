@@ -1,20 +1,20 @@
 {
-  "name": "nara_wpe",
-  "package": "nara-wpe",
-  "version": "1.0.0",
-  "title": "مكتبة nara_wpe — مكتبة nara_wpe للغة APL للغة APL",
-  "description": "مكتبة nara_wpe للغة APL. كلمات عربية للغة APL تلف حزمة nara_wpe.",
-  "entry": "nara_wpe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nara-wpe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nara_wpe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nara_wpe"
+ "name": "nara_wpe",
+ "package": "nara-wpe",
+ "version": "1.0.0",
+ "title": "مكتبة nara_wpe للغة APL",
+ "description": "مكتبة nara_wpe للغة APL. كلمات عربية للغة APL تلف حزمة nara_wpe.",
+ "entry": "nara_wpe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nara-wpe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nara_wpe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nara_wpe"
 }
